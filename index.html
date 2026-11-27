@@ -8,11 +8,11 @@
 <meta name="theme-color" content="#15110D">
 <meta property="og:title" content="Mütter's Bakery">
 <meta property="og:description" content="Small-batch artisan sourdough, baked to order. Pick up from Rehab City.">
-<meta property="og:image" content="https://mutterbakery.shop/images/og.jpg">
-<meta property="og:url" content="https://mutterbakery.shop/">
+<meta property="og:image" content="https://muttersbakery.github.io/mutter-bakery-orders/og.jpg">
+<meta property="og:url" content="https://muttersbakery.github.io/mutter-bakery-orders/">
 <meta property="og:type" content="website">
-<link rel="icon" href="images/icon.jpg">
-<link rel="apple-touch-icon" href="images/icon.jpg">
+<link rel="icon" href="icon.jpg">
+<link rel="apple-touch-icon" href="icon.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Italiana&family=Jost:wght@300;400;500&family=Cormorant+Garamond:ital,wght@0,400;1,400;1,500&display=swap" rel="stylesheet">
@@ -56,7 +56,7 @@
 
   /* ---------- hero ---------- */
   .hero{min-height:100svh;display:grid;place-items:center;text-align:center;position:relative;padding:120px 0 90px;
-    background:linear-gradient(180deg,rgba(21,17,13,.6) 0%,rgba(21,17,13,.4) 45%,rgba(21,17,13,.97) 100%),url(images/hero.jpg) center/cover,#3A2A1C}
+    background:linear-gradient(180deg,rgba(21,17,13,.6) 0%,rgba(21,17,13,.4) 45%,rgba(21,17,13,.97) 100%),url(hero.jpg) center/cover,#3A2A1C}
   .wordmark .wm{display:block;font-family:'Italiana',serif;font-weight:400;font-size:clamp(3rem,9vw,6.6rem);line-height:1.02;letter-spacing:.03em}
   .wordmark .tg{display:block;font-weight:300;font-size:clamp(1.05rem,2.2vw,1.55rem);margin-top:18px;opacity:.9}
   .hero .script{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.3rem;color:var(--muted);margin:22px 0 40px}
@@ -70,7 +70,7 @@
 
   /* ---------- about ---------- */
   .about .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,7vw,90px);align-items:center}
-  .about .photo{aspect-ratio:4/5;background:url(images/story.jpg) center/cover,#2B2219}
+  .about .photo{aspect-ratio:4/5;background:url(story.jpg) center/cover,#2B2219}
   .about p{color:var(--muted);font-size:1.05rem;margin-top:22px;max-width:52ch}
   .facts{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:40px}
   .facts div{background:var(--night);padding:20px 16px;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.2rem;line-height:1.3}
@@ -269,10 +269,10 @@
 
 <section class="gallery" aria-label="Photos of our bread">
   <div class="grid">
-    <div style="background-image:url(images/whole-wheat.jpg)" role="img" aria-label="Seeded loaf on a cooling rack"></div>
-    <div style="background-image:url(images/g3.jpg)" role="img" aria-label="Two loaves on baking paper"></div>
-    <div style="background-image:url(images/olives-tomato.jpg)" role="img" aria-label="Sliced olive and sun-dried tomato loaf"></div>
-    <div style="background-image:url(images/olives.jpg)" role="img" aria-label="Olive loaf on a cooling rack"></div>
+    <div style="background-image:url(whole-wheat.jpg)" role="img" aria-label="Seeded loaf on a cooling rack"></div>
+    <div style="background-image:url(g3.jpg)" role="img" aria-label="Two loaves on baking paper"></div>
+    <div style="background-image:url(olives-tomato.jpg)" role="img" aria-label="Sliced olive and sun-dried tomato loaf"></div>
+    <div style="background-image:url(olives.jpg)" role="img" aria-label="Olive loaf on a cooling rack"></div>
   </div>
 </section>
 
@@ -386,10 +386,10 @@
 
   // Photos and descriptions for each flavor key the order system returns.
   const INFO = {
-    classic:      { img: 'images/classic.jpg',       desc: 'Crackling golden crust and a soft, open crumb. Our everyday loaf.' },
-    olives:       { img: 'images/olives.jpg',        desc: 'Olives folded through for a savory, briny bite in every slice.' },
-    olivesTomato: { img: 'images/olives-tomato.jpg', desc: 'Briny olives and sweet sun-dried tomatoes together.' },
-    wholeWheat:   { img: 'images/whole-wheat.jpg',   desc: 'Hearty whole-wheat sourdough with a deep, nutty flavor.' }
+    classic:      { img: 'classic.jpg',       desc: 'Crackling golden crust and a soft, open crumb. Our everyday loaf.' },
+    olives:       { img: 'olives.jpg',        desc: 'Olives folded through for a savory, briny bite in every slice.' },
+    olivesTomato: { img: 'olives-tomato.jpg', desc: 'Briny olives and sweet sun-dried tomatoes together.' },
+    wholeWheat:   { img: 'whole-wheat.jpg',   desc: 'Hearty whole-wheat sourdough with a deep, nutty flavor.' }
   };
   // Shown only until the live menu loads, or if the order system can't be reached.
   const FALLBACK = [
